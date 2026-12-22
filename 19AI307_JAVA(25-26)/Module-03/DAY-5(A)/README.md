@@ -15,8 +15,8 @@ To demonstrate accessing an inner class from an outer class in Java.
 
 ## PROGRAM:
 
-#### Developed by: Kailash V
-#### RegisterNumber:  212224240067
+#### Developed by: Simon Malachi S
+#### RegisterNumber:  212224040318
 
 ## SOURCE CODE:
 ```
