@@ -27,8 +27,8 @@ To write a Java program that implements a parameterized constructor to initializ
      - Call the display function to show the student details.</br>
 8. End the program.
 
-#### Developed by: Kailash V
-#### RegisterNumber:  212224240067
+#### Developed by: Simon Malachi S
+#### RegisterNumber:  212224040318
 
 ## SOURCE CODE:
 ```
