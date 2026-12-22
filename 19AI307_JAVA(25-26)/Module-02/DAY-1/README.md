@@ -20,8 +20,8 @@ To define a Java class named Teacher with attributes name, subject, and experien
 6. Display the teacher’s details using print statements.
 7. End the program.
 
-#### Developed by: Kailash V
-#### RegisterNumber:  212224240067
+#### Developed by: Simon Malachi S
+#### RegisterNumber:  212224040318
 
 ## SOURCE CODE:
 ```
