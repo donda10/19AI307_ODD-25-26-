@@ -23,8 +23,8 @@ To write a Java program using looping statements to print a right-angled triangl
   ```
 /*
 Program to implement variables and Operators using Java
-Developed by: Kailash V
-RegisterNumber:  212224240067
+Developed by: Simon Malachi S
+RegisterNumber:  212224040318
 */
 ```
 
